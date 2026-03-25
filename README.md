@@ -21,17 +21,15 @@
 
 ## 👨‍💻 Sobre mim
 
-```typescript
-const cairo = {
-  role:       "Frontend Developer",
-  location:   "Manaus, AM — Brazil",
-  education:  "Software Engineering @ IFAM (7th semester)",
-  languages:  ["Portuguese (native)", "English (advanced)"],
-  achievement: "2× International Math Olympiad Champion 🏅",
-  currentWork: "Migrating B2B marketplace from JHipster → React + TypeScript",
-  interests:  ["Frontend Architecture", "AI/ML", "Clean Code"],
-};
-```
+<table>
+  <tr><td>🧑‍💻 <strong>Role</strong></td><td>Frontend Developer</td></tr>
+  <tr><td>📍 <strong>Location</strong></td><td>Manaus, AM — Brazil</td></tr>
+  <tr><td>🎓 <strong>Education</strong></td><td>Software Engineering @ IFAM (7th semester)</td></tr>
+  <tr><td>🌐 <strong>Languages</strong></td><td>Portuguese (native) · English (advanced)</td></tr>
+  <tr><td>🏅 <strong>Achievement</strong></td><td>2× International Math Olympiad Champion</td></tr>
+  <tr><td>⚡ <strong>Current Work</strong></td><td>Migrating B2B marketplace from JHipster → React + TypeScript</td></tr>
+  <tr><td>🎯 <strong>Interests</strong></td><td>Frontend Architecture · AI/ML · Clean Code</td></tr>
+</table>
 
 ---
 
@@ -63,19 +61,6 @@ const cairo = {
 
 ---
 
-## 📊 GitHub Stats
-
-<div align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=Cairo-Carneiro&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Cairo-Carneiro&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" />
-</div>
-
-<div align="cente
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Cairo-Carneiro&theme=tokyonight&hide_border=true" />
-</div>
-
----
-
 ## 🏆 Experiência
 
 | Empresa | Cargo | Período |
@@ -89,5 +74,4 @@ const cairo = {
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=100&section=footer" width="100%"/>
 
-</div>
 </div>
