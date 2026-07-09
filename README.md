@@ -22,7 +22,7 @@
 ## 👨‍💻 Sobre mim
 
 <table>
-  <tr><td>🧑‍💻 <strong>Role</strong></td><td>Frontend Developer</td></tr>
+  <tr><td>🧑‍💻 <strong>Role</strong></td><td>Fullstack Developer</td></tr>
   <tr><td>📍 <strong>Location</strong></td><td>Manaus, AM — Brazil</td></tr>
   <tr><td>🎓 <strong>Education</strong></td><td>Software Engineering @ IFAM (7th semester)</td></tr>
   <tr><td>🌐 <strong>Languages</strong></td><td>Portuguese (native) · English (advanced)</td></tr>
