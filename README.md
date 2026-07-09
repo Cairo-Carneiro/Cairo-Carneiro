@@ -65,7 +65,7 @@
 
 | Empresa | Cargo | Período |
 |---|---|---|
-| 🏛️ INOVA — Polo de Inovação IFAM | Frontend Developer | Ago 2025 – Presente |
+| 🏛️ INOVA — Polo de Inovação IFAM | Frontend Developer | Ago 2025 – Jan 2026|
 | 💼 STG Digital | Systems Developer | Mar – Jul 2025 |
 
 ---
