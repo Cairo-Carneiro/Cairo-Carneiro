@@ -27,7 +27,7 @@
   <tr><td>🎓 <strong>Education</strong></td><td>Software Engineering @ IFAM </td></tr>
   <tr><td>🌐 <strong>Languages</strong></td><td>Portuguese (native) · English (advanced)</td></tr>
   <tr><td>🏅 <strong>Achievement</strong></td><td>2× International Math Olympiad Champion</td></tr>
-  <tr><td>⚡ <strong>Current Work</strong></td><td>Software Developer</td></tr>
+  <tr><td>⚡ <strong>Current Work</strong></td><td>Software Developer Jabil </td></tr>
   <tr><td>🎯 <strong>Interests</strong></td><td>Frontend Architecture · AI/ML · Clean Code</td></tr>
 </table>
 
